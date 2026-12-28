@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { ListCardsGrid } from "./ListCardsGrid";
-import { ListCardSkeleton } from "../ListCard";
+import { Skeleton } from "../Skeleton";
 
 const LIST_NAMES = [
   "Best of the SNES",
@@ -66,7 +66,7 @@ export const Loading: Story = {
   args: {
     isLoading: true,
     children: Array.from({ length: 6 }, (_, index) => (
-      <ListCardSkeleton key={index} />
+      <Skeleton key={index} style={{ aspectRatio: "1" }} />
     )),
   },
 };
