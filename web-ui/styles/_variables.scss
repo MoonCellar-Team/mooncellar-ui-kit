@@ -1,0 +1,16 @@
+@use "colors" as *;
+@use "sass:math";
+
+//main
+$radius: 8px;
+
+//ratio
+$coverRatio: math.div(528, 704);
+
+//height
+$headerHeight: 45px;
+
+//shadows
+$shadowBorder: 0px 0px 5px 0px $blackBorderColor;
+$basicShadow: 0px 8px 24px 0px $blackBorderColor;
+$toastShadow: 0px 8px 24px 0px #14141480;

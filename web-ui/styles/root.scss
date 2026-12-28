@@ -1,0 +1,59 @@
+@forward "../../tokens/vars/colors";
+@forward "../../tokens/vars/common";
+@forward "../../tokens/vars/components";
+
+p {
+  font-size: 14px;
+}
+
+h1 {
+  font-size: 24px;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+.container {
+  padding: var(--container-padding-top) var(--padding-x5)
+    var(--container-padding-bottom) var(--padding-x5);
+
+  --page-height-available: calc(
+    100dvh - var(--container-padding-top) - var(--container-padding-bottom)
+  );
+
+  &_topMenu {
+    @include mediaMax($screenExpandOverlap) {
+      --container-padding-top: var(--padding-x25);
+    }
+  }
+
+  &_bottomBar {
+    --container-padding-bottom: var(--padding-x13);
+  }
+
+  &_bare {
+    --container-padding-top: var(--padding-x5);
+  }
+  width: 100%;
+  height: fit-content;
+  max-width: var(--page-width);
+  margin-inline: auto;
+
+  @media (max-width: 768px) {
+    padding-inline: var(--padding-x1);
+  }
+}
+
+* {
+  scrollbar-width: none;
+  font-family: var(--font-general);
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

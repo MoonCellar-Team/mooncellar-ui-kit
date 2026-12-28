@@ -11,7 +11,7 @@ Shared UI libraries, design tokens, official brand assets, and application templ
 | `mcui/` | C++14 Dear ImGui UI library for native game ports (launchers, overlays, notifications) |
 | `tauri-ui/` | React + CSS UI kit for Tauri 2 desktop/handheld apps with gamepad navigation |
 | `tauri-app-template/` | Starter template for multi-platform Tauri 2 + Rust + React + Vite apps |
-| `web-ui/` | Planned extraction target for domain-free MoonCellar web React + SCSS components |
+| `web-ui/` | Framework-agnostic React + SCSS web UI kit (71 components, `svg/` icons, SCSS mixins, `WebUIProvider`, hooks, utils, types, stories) |
 | `scripts/` | Synchronization tooling (`bun scripts/sync.ts [--check]`) |
 
 ## Synchronization

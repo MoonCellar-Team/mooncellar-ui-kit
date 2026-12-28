@@ -1,0 +1,80 @@
+$screenSm: 500px;
+$screenMd: 768px;
+$screenHeightSm: 720px;
+$screen960: 960px;
+$screenLg: 996px;
+$screenGt: 1200px;
+$screenLaptop: 1250px;
+$screenEx: 1440px;
+$screenXx: 1724px;
+// ExpandMenu toggles are 200px wide and pinned to the viewport edges;
+// below this width they overlap the 1400px content column
+$screenExpandOverlap: 1759px;
+
+@mixin media($min, $max) {
+  @media (min-width: $min) and (max-width: $max) {
+    @content;
+  }
+}
+
+@mixin mediaMin($min) {
+  @media (min-width: $min) {
+    @content;
+  }
+}
+
+@mixin mediaMax($max) {
+  @media (max-width: $max) {
+    @content;
+  }
+}
+
+@mixin mediaMaxHeight($max) {
+  @media (max-height: $max) {
+    @content;
+  }
+}
+
+@mixin mediaXx {
+  @media (max-width: $screenXx) {
+    @content;
+  }
+}
+
+@mixin mediaEx {
+  @media (max-width: $screenEx) {
+    @content;
+  }
+}
+@mixin mediaGt {
+  @media (max-width: $screenGt) {
+    @content;
+  }
+}
+@mixin mediaLg {
+  @media (max-width: $screenLg) {
+    @content;
+  }
+}
+
+@mixin media960 {
+  @media (max-width: $screen960) {
+    @content;
+  }
+}
+@mixin mediaMd {
+  @media (max-width: $screenMd) {
+    @content;
+  }
+}
+@mixin mediaSm {
+  @media (max-width: $screenSm) {
+    @content;
+  }
+}
+
+@mixin reducedMotion {
+  @media (prefers-reduced-motion: reduce) {
+    @content;
+  }
+}
