@@ -52,3 +52,18 @@ To update a consumer to the latest `main`:
 ```bash
 git submodule update --remote <path>
 ```
+
+Or pin a consumer to a specific release tag:
+
+```bash
+git -C <path> fetch --tags
+git -C <path> checkout v0.1.0
+```
+
+## Versioning & Releases
+
+`mooncellar-ui-kit` follows **Semantic Versioning** (`vMAJOR.MINOR.PATCH`):
+1. Update `"version"` in `package.json` and document changes in `CHANGELOG.md`.
+2. Run `bun scripts/sync.ts --check`.
+3. Create an annotated git tag (`git tag -a vX.Y.Z -m "vX.Y.Z"`) and push `main` with tags (`git push origin main --tags`).
+4. Bump the submodule pointer in consumer repositories in a follow-up commit.
