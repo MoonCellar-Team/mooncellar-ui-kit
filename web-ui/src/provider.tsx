@@ -7,6 +7,7 @@ import {
   CSSProperties,
   ImgHTMLAttributes,
   ReactNode,
+  Ref,
   useCallback,
   useContext,
   useEffect,
@@ -23,6 +24,7 @@ export type IScrollPosition =
 export interface WebUILinkProps
   extends Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href"> {
   href: string;
+  ref?: Ref<HTMLAnchorElement>;
   prefetch?: boolean | null;
   replace?: boolean;
   scroll?: boolean;
@@ -34,6 +36,7 @@ export interface WebUIImageProps
   extends Omit<ImgHTMLAttributes<HTMLImageElement>, "src" | "width" | "height"> {
   src: string;
   alt: string;
+  ref?: Ref<HTMLImageElement>;
   width?: number | `${number}`;
   height?: number | `${number}`;
   fill?: boolean;
@@ -56,7 +59,7 @@ export interface WebUIExpandState {
 }
 
 export interface WebUIRecentEmojisState {
-  recentEmojis: string[];
+  recentEmojis?: string[];
   addRecentEmoji: (emoji: string) => void;
 }
 
