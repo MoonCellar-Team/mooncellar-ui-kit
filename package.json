@@ -1,0 +1,10 @@
+{
+  "name": "@mooncellar/ui-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared MoonCellar UI kits, design tokens, brand assets, and desktop/port templates",
+  "scripts": {
+    "sync": "bun scripts/sync.ts",
+    "sync:check": "bun scripts/sync.ts --check"
+  }
+}

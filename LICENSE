@@ -1,0 +1,93 @@
+MoonCellar Source-Available License, Version 1.0
+
+Copyright (c) 2024-2026 Daniil Stasulevich (alexgrist14) and
+Sergey Toreev (SergeyHist). All rights reserved.
+
+The source code of MoonCellar (the "Software") is published so that it can be
+read, studied and improved by way of contributions to the original project at
+https://github.com/MoonCellar-Team/MoonCellar. The Software is not free or open
+source software: every right that is not expressly granted below is reserved.
+
+1. Grant
+
+   Subject to the limitations in section 2 and the conditions in section 3, you
+   are granted a non-exclusive, worldwide, royalty-free permission to:
+
+   a) view, read and study the Software;
+
+   b) copy the Software and make modified versions of it;
+
+   c) run the Software, modified or unmodified, on hardware you control, solely
+      to evaluate it or to develop and test a contribution to the original
+      project; and
+
+   d) submit contributions to the original project, on the terms of section 4.
+
+2. Limitations
+
+   You may not:
+
+   a) deploy, host, publish or otherwise make the Software or any modified
+      version of it available to any person other than yourself, whether over a
+      network or by any other means, publicly or privately, for a fee or free
+      of charge;
+
+   b) use the Software, or any part of it, in or as part of any other product,
+      service or work;
+
+   c) distribute copies of the Software or of a modified version, other than by
+      submitting them as a contribution to the original project;
+
+   d) sublicense, sell, rent or lease the Software; or
+
+   e) remove, obscure or alter this license, any copyright notice or any
+      attribution contained in the Software.
+
+3. Conditions
+
+   Every copy you make must include this license in full, together with all
+   copyright notices contained in the Software.
+
+4. Contributions
+
+   By submitting a contribution - a pull request, a patch or any other material
+   offered for inclusion in the original project - you grant the copyright
+   holders a perpetual, worldwide, non-exclusive, irrevocable, royalty-free,
+   sublicensable license to use, reproduce, modify, publish, distribute and
+   relicense that contribution as part of the Software, under this or any other
+   license terms. You confirm that you are entitled to grant that license and
+   that the contribution is your own work.
+
+5. Use of the public service
+
+   This license governs the source code only. It places no restriction on the
+   use of the official MoonCellar instance at https://mooncellar.space, which
+   anyone may use under the terms published there.
+
+6. Name
+
+   This license grants no right to use the name "MoonCellar", the project logo,
+   or any other trade mark of the copyright holders.
+
+7. Termination
+
+   The permissions granted by this license terminate automatically if you
+   breach any of its terms. They may be reinstated only in writing by the
+   copyright holders.
+
+8. Earlier versions
+
+   Every version of the Software published before the commit that introduced
+   this license was released under the GNU General Public License, version 3,
+   and remains available under that license. This license applies to the
+   Software from that commit onwards.
+
+9. No warranty and no liability
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+   IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
