@@ -251,6 +251,7 @@ export function useGamepadNav(options: GamepadNavOptions) {
     window.addEventListener("keydown", onKeyDown);
 
     const handleAction = (action: string) => {
+      if (document.hidden || !document.hasFocus()) return;
       if (action === "up" || action === "down" || action === "left" || action === "right") {
         moveFocus(action);
       } else if (action === "confirm") {

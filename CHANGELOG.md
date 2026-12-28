@@ -3,6 +3,11 @@
 All notable changes to `MoonCellar-Team/mooncellar-ui-kit` are documented in this file.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.2.1] - 2026-12-28
+
+### Fixed
+- `tauri-ui`: Ignore gamepad navigation actions in `useGamepadNav` when the document is hidden or unfocused so background windows do not react to controller input.
+
 ## [0.2.0] - 2026-12-28
 
 ### Added
