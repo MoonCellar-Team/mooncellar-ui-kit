@@ -39,6 +39,7 @@
         flex: 0 0 auto;
         margin-left: 0;
         border-radius: var(--radius-x3);
+        min-height: calc(var(--field-control-height) - var(--padding-x05) * 2);
       }
 
       .tabs__group .tabs__button {
@@ -83,6 +84,7 @@
     height: fit-content;
 
     &_adaptive {
+      min-height: 0;
       height: max(1.8vw, 18px);
       font-size: max(0.8vw, 12px);
     }

@@ -95,7 +95,7 @@ import { ButtonGroup } from "@/src/lib/shared/ui/Button/ButtonGroup";
 `compact` drops the padding to `x05`/`x1`: a text button becomes a 20px-tall pill, a pill with
 13px type (`GHOST`) 26px, an icon 22px instead of 38px. It is a layout decision, not a style
 choice, and it is right in exactly one situation: **the button sits inside something that is
-already sized, and a 32px button would push that container open.**
+already sized, and a 40px button would push that container open.**
 
 - In: the site header bar (45px tall, its nav pills are 26px) and the hubs panel it opens; a
   dropdown's or a date picker's own chrome — `Reset` inside the dropdown field, `Clear`/`Today`
@@ -130,6 +130,9 @@ public action.
   is wide.
 - Any padding override keeps inline padding at twice the block padding on the same scale; a 1:3
   button reads as a different control next to its neighbours.
+- Default buttons use `min-height: var(--field-control-height)` (40px, and `min-width` on
+  `isOnlyIcon`) so buttons, inputs, dropdowns and segmented `Tabs` align in toolbars. `compact`
+  and `GHOST` reset `min-height: 0`; `SEGMENTED` reserves `calc(var(--field-control-height) - var(--padding-x05) * 2)` for the `Tabs` container padding.
 - Every button is `--radius-button`, wherever it sits, with no exceptions.
 - **A consumer's `className` on `Button` is for layout only** — margin, grid placement, width or
   flex sizing, `align-self`, `justify-content` of its content. Colour, radius, padding, font and

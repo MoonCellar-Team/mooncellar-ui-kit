@@ -6,6 +6,7 @@
   border-color: var(--color-bg-primary);
   font-size: 14px;
   padding: var(--padding-x2) var(--padding-x4);
+  min-height: var(--field-control-height);
   gap: var(--gap-x2);
   transition: 0.2s;
 
@@ -66,6 +67,7 @@
   }
 
   &_segmentedColor {
+    min-height: calc(var(--field-control-height) - var(--padding-x05) * 2);
     background-color: transparent;
     border-color: transparent;
     color: var(--color-text-muted);
@@ -83,6 +85,7 @@
   }
 
   &_ghostColor {
+    min-height: 0;
     padding: var(--padding-x05) var(--padding-x1);
     border-color: transparent;
     background-color: transparent;
@@ -102,6 +105,10 @@
       svg path {
         fill: currentColor;
       }
+    }
+
+    &.button_square {
+      min-width: 0;
     }
   }
 
@@ -149,10 +156,13 @@
 
   &_square {
     flex-shrink: 0;
+    min-width: var(--field-control-height);
     aspect-ratio: 1;
   }
 
   &_compact {
+    min-height: 0;
+    min-width: 0;
     padding: var(--padding-x05) var(--padding-x1);
 
     &.button_icon {

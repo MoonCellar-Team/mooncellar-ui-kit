@@ -3,7 +3,10 @@
 }
 
 .container {
+  display: flex;
+  align-items: center;
   width: 100%;
+  min-height: var(--field-control-height);
   background: var(--color-bg-primary);
   border-radius: var(--radius-control);
   border: 2px solid transparent;
@@ -21,8 +24,6 @@
 
   &_withHelp,
   &_withIcon {
-    display: flex;
-    align-items: center;
     gap: var(--gap-x2);
   }
 

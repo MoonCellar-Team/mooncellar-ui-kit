@@ -85,6 +85,8 @@ import { Tabs } from "@/src/lib/shared/ui/Tabs";
   the same `tabs__button` class and `aria-pressed` as a plain tab. The `Link` itself takes `flex: 1`;
   stretching only the button inside left link tabs at their content width.
 - No `"use client"`: import it from a client component, never directly into a route file.
+- Segmented `Tabs` (`theme="segmented"`) aligns to `--field-control-height` (40px) via its inner
+  button `min-height` plus container padding, matching `Button`, `Input` and `Dropdown` in toolbars.
 
 ## Storybook
 
