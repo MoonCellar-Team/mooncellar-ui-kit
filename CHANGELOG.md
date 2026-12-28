@@ -3,6 +3,16 @@
 All notable changes to `MoonCellar-Team/mooncellar-ui-kit` are documented in this file.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.2.0] - 2026-12-28
+
+### Added
+- `assets/`: Official `MoonCellarHub` brand logo PNGs (`logo-hub-text*.png`, `logo-hub-full*.png`).
+- `tauri-ui`: `BrandLogo` `brand` prop (`"mooncellar" | "mooncellarhub"`, default `"mooncellar"`) plus `BrandLogoBrand`, `logoHubText`, and `logoHubFull` exports so consumer projects can select their product wordmark/full mark directly from the UI kit.
+- `tauri-ui`: Optional `onKeyDown` prop on `Input`.
+
+### Fixed
+- `tauri-ui`: Do not intercept keyboard navigation (`Arrow*`, `Enter`, `Space`, `[`, `]`) inside text inputs, textareas, or content-editable elements in `useGamepadNav`.
+
 ## [0.1.1] - 2026-12-28
 
 ### Fixed

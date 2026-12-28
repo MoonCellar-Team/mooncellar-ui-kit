@@ -2,6 +2,28 @@ import { useEffect, useRef } from "react";
 
 type Direction = "up" | "down" | "left" | "right";
 
+const NON_TEXT_INPUT_TYPES = new Set([
+  "button",
+  "checkbox",
+  "color",
+  "file",
+  "hidden",
+  "image",
+  "radio",
+  "range",
+  "reset",
+  "submit",
+]);
+
+function isTextEntryElement(el: Element | null): boolean {
+  if (!el) return false;
+  if (el instanceof HTMLTextAreaElement) return true;
+  if (el instanceof HTMLInputElement) {
+    return !NON_TEXT_INPUT_TYPES.has(el.type.toLowerCase());
+  }
+  return el instanceof HTMLElement && el.isContentEditable;
+}
+
 export interface GamepadNavOptions {
   onPrevTab?: () => void;
   onNextTab?: () => void;
@@ -191,6 +213,13 @@ export function useGamepadNav(options: GamepadNavOptions) {
     window.addEventListener("pointerdown", onPointerDown);
 
     const onKeyDown = (e: KeyboardEvent) => {
+      const target = (e.target as Element | null) ?? document.activeElement;
+      if (isTextEntryElement(target)) {
+        if (e.key === "Escape") {
+          optsRef.current.onBack?.();
+        }
+        return;
+      }
       if (e.key === "ArrowUp") {
         e.preventDefault();
         moveFocus("up");

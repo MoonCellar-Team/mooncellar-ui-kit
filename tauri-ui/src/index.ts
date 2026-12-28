@@ -6,8 +6,11 @@ export { Box } from "./Box";
 export {
   BrandLogo,
   logoFull,
+  logoHubFull,
+  logoHubText,
   logoIcon,
   logoText,
+  type BrandLogoBrand,
   type BrandLogoTone,
   type BrandLogoVariant,
 } from "./BrandLogo";

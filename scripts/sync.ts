@@ -154,6 +154,10 @@ const brandFiles = [
   "logo-text-black.png",
   "logo-full.png",
   "logo-full-black.png",
+  "logo-hub-text.png",
+  "logo-hub-text-black.png",
+  "logo-hub-full.png",
+  "logo-hub-full-black.png",
 ];
 
 // 1. tokens/design-tokens.css -> mcui/src/mcui_tokens.h

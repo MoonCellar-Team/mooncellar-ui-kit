@@ -1,13 +1,17 @@
+import type { KeyboardEventHandler } from "react";
+
 export function Input({
   value,
   placeholder,
   readOnly = false,
   onChange,
+  onKeyDown,
 }: {
   value: string;
   placeholder?: string;
   readOnly?: boolean;
   onChange?: (next: string) => void;
+  onKeyDown?: KeyboardEventHandler<HTMLInputElement>;
 }) {
   return (
     <input
@@ -18,6 +22,7 @@ export function Input({
       placeholder={placeholder}
       readOnly={readOnly}
       onChange={(e) => onChange?.(e.target.value)}
+      onKeyDown={onKeyDown}
     />
   );
 }

@@ -4,7 +4,7 @@ Shared React + CSS UI kit for MoonCellar **Tauri 2 + React + Vite** applications
 
 ## Components (`src/index.ts`)
 
-- **Branding & graphics:** `BrandLogo` (`text` / `icon` / `full`), `Icon` (24×24 outline SVG, stroke 1.8).
+- **Branding & graphics:** `BrandLogo` (`brand`: `mooncellar` / `mooncellarhub`; `variant`: `text` / `icon` / `full`; `tone`: `light` / `dark`), `Icon` (24×24 outline SVG, stroke 1.8).
 - **Surfaces & layout:** `Box`, `SectionTitle`, `Modal` (`default` / `wide`, scroll lock, sticky header/footer, `Scrollbar`), `Scrollbar` (`default` and `absolute` modes).
 - **Controls:** `Button` (`default` / `accent` / `danger` / `ghost`), `ToggleSwitch`, `Segmented` (with `LB`/`RB` support), `Input`, `RangeSlider`, `Select` (searchable dropdown with wheel scroll containment and `Scrollbar`).
 - **Data & feedback:** `ProgressBar`, `StatusBadge`, `AchievementCard`, `DeviceCode`, `ToastHost`.
