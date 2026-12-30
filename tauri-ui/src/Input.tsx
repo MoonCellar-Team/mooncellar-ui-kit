@@ -27,6 +27,41 @@ export function Input({
   );
 }
 
+export function Textarea({
+  value,
+  placeholder,
+  rows,
+  readOnly = false,
+  disabled = false,
+  className,
+  onChange,
+  onKeyDown,
+}: {
+  value: string;
+  placeholder?: string;
+  rows?: number;
+  readOnly?: boolean;
+  disabled?: boolean;
+  className?: string;
+  onChange?: (next: string) => void;
+  onKeyDown?: KeyboardEventHandler<HTMLTextAreaElement>;
+}) {
+  const cls = className ? `mc-textarea ${className}` : "mc-textarea";
+  return (
+    <textarea
+      data-mc-focusable=""
+      className={cls}
+      value={value}
+      placeholder={placeholder}
+      rows={rows}
+      readOnly={readOnly}
+      disabled={disabled}
+      onChange={(e) => onChange?.(e.target.value)}
+      onKeyDown={onKeyDown}
+    />
+  );
+}
+
 export function RangeSlider({
   label,
   value,

@@ -3,6 +3,18 @@
 All notable changes to `MoonCellar-Team/mooncellar-ui-kit` are documented in this file.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.3.0] - 2026-12-30
+
+### Added
+- `tauri-ui`: `IconButton` component with strict `1:1` aspect ratio (`aspect-ratio: 1 / 1`) and CSS custom properties (`--mc-icon-btn-size`, `--mc-icon-btn-pad`, `--mc-icon-btn-icon`) for responsive scaling inside compact cards.
+- `tauri-ui`: `SubTabs`, `CodeBox`, `LoadingState`, `Spinner`, `Textarea`, `Chip`, and `ChipList` components.
+- `tauri-ui`: Additional `Icon` glyphs (`edit`, `export`, `trash`, `check-square`, `zoom-in`, `search`, `external-link`, `copy`) plus optional `className` prop.
+
+### Fixed
+- `tauri-ui`: Fix `ToggleSwitch` active knob translation (`translateX(100%)`).
+- `tauri-ui`: Align `Input` text color, single-line height (`--field-control-height`), full-width flex behavior inside `Box`/`Modal`, and italic placeholder styling for `Input`, `Textarea`, and `Select`.
+- `tauri-ui`: Allow open `Select` dropdowns inside `Modal` to render above modal chrome without clipping.
+
 ## [0.2.1] - 2026-12-28
 
 ### Fixed

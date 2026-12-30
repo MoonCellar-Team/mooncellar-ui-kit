@@ -11,7 +11,15 @@ export type IconName =
   | "sliders"
   | "volume"
   | "user"
-  | "check";
+  | "check"
+  | "edit"
+  | "export"
+  | "trash"
+  | "check-square"
+  | "zoom-in"
+  | "search"
+  | "external-link"
+  | "copy";
 
 const PATHS: Record<IconName, string> = {
   stars:
@@ -28,16 +36,35 @@ const PATHS: Record<IconName, string> = {
   volume: "M4 10h4l5-4v12l-5-4H4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12",
   user: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0",
   check: "M5 13l4 4L19 7",
+  edit: "M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z",
+  export: "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12",
+  trash:
+    "M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6",
+  "check-square":
+    "M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11",
+  "zoom-in": "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM20 20l-3.5-3.5M11 8v6M8 11h6",
+  search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM20 20l-3.5-3.5",
+  "external-link": "M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3",
+  copy: "M8 8h12v12H8zM4 16V4h12",
 };
 
 /** 24x24 outline SVG icon matching packages/port-ui and shared/ui/svg (stroke 1.8). */
-export function Icon({ name, size = 20 }: { name: IconName; size?: number }) {
+export function Icon({
+  name,
+  size = 20,
+  className,
+}: {
+  name: IconName;
+  size?: number;
+  className?: string;
+}) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 24 24"
       width={size}
       height={size}
+      className={className}
       fill="none"
       stroke="currentColor"
       strokeWidth="1.8"
