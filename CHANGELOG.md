@@ -3,6 +3,11 @@
 All notable changes to `MoonCellar-Team/mooncellar-ui-kit` are documented in this file.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.3.1] - 2026-12-30
+
+### Fixed
+- `tauri-ui`: Expose optional `spellCheck` prop on `Textarea` so callers can disable spellcheck underlines on raw cookies, tokens, and JSON.
+
 ## [0.3.0] - 2026-12-30
 
 ### Added

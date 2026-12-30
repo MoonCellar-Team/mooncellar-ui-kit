@@ -33,6 +33,7 @@ export function Textarea({
   rows,
   readOnly = false,
   disabled = false,
+  spellCheck,
   className,
   onChange,
   onKeyDown,
@@ -42,6 +43,7 @@ export function Textarea({
   rows?: number;
   readOnly?: boolean;
   disabled?: boolean;
+  spellCheck?: boolean;
   className?: string;
   onChange?: (next: string) => void;
   onKeyDown?: KeyboardEventHandler<HTMLTextAreaElement>;
@@ -56,6 +58,7 @@ export function Textarea({
       rows={rows}
       readOnly={readOnly}
       disabled={disabled}
+      spellCheck={spellCheck}
       onChange={(e) => onChange?.(e.target.value)}
       onKeyDown={onKeyDown}
     />
