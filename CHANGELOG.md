@@ -3,6 +3,13 @@
 All notable changes to `MoonCellar-Team/mooncellar-ui-kit` are documented in this file.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.5.0] - 2027-01-01
+
+### Added
+- `tauri-ui`: `GamepadGlyph` component (`A`/`B`/`X`/`Y`, `LB`/`RB`, `LT`/`RT`, `MENU`/`VIEW`/`R3`) styled strictly with MoonCellar design tokens.
+- `tauri-ui`: `TvHud` bottom controller prompt bar and `TvTwoPane` two-pane console layout with `LT`/`RT` rail hints and token-aligned borders/surfaces.
+- `tauri-ui`: `useGamepadActions` hook in `gamepad.tsx` for extended TV/Gamepad actions (`X`, `Y`, `LT`, `RT`, `Menu`, `View`, `R3`) alongside `useGamepadNav`.
+
 ## [0.4.0] - 2026-12-31
 
 ### Added

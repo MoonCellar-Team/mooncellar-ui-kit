@@ -20,10 +20,15 @@ export { CodeBox } from "./CodeBox";
 export { DeviceCode } from "./DeviceCode";
 export {
   GamepadHints,
+  useGamepadActions,
   useGamepadNav,
+  type GamepadActionHandlers,
   type GamepadHintsLabels,
   type GamepadNavOptions,
 } from "./gamepad";
+export { GamepadGlyph, type GamepadButtonGlyph } from "./GamepadGlyph";
+export { TvHud, type TvHudPrompt } from "./TvHud";
+export { TvTwoPane, type TvPaneItem } from "./TvTwoPane";
 export { Icon, type IconName } from "./Icon";
 export { IconButton, type IconButtonSize } from "./IconButton";
 export { Input, RangeSlider, Textarea } from "./Input";
