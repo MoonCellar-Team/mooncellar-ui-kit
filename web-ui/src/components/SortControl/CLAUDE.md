@@ -1,8 +1,8 @@
 # SortControl
 
-A sort field: a `Dropdown` with the sort keys and a square chevron `Button` beside it that
-flips the order between ascending and descending. With `label` it is wrapped in a
-`FilterGroup` (`h4` above the row).
+A sort field: a `Dropdown` with the sort keys and a square sort-direction `Button` beside it
+that flips the order between ascending (`SvgSortAsc`) and descending (`SvgSortDesc`). With `label`
+it is wrapped in a `FilterGroup` (`h4` above the row).
 
 ## When to use
 
@@ -17,7 +17,7 @@ flips the order between ascending and descending. With `label` it is wrapped in 
 | ----------------- | --------------------------------------------------------- | ------- | ----------------------------------------------------------------------------- |
 | `options`         | `ISortControlOption<T>[]` (`{ value: T; label: string }`) | —       | Sort keys, in display order.                                                  |
 | `sortBy`          | `T \| undefined`                                          | —       | Current key; `undefined` shows the placeholder and disables the order button. |
-| `sortOrder`       | `ISortOrder` (`"asc" \| "desc"`)                          | —       | Current order. `asc` points the chevron up.                                   |
+| `sortOrder`       | `ISortOrder` (`"asc" \| "desc"`)                          | —       | Current order. Renders `SvgSortAsc` for `asc` and `SvgSortDesc` for `desc`.   |
 | `onChange`        | `(sortBy: T \| undefined, sortOrder: ISortOrder) => void` | —       | Fires with both values on every change; `undefined` only after a reset.       |
 | `label`           | `string`                                                  | —       | Heading above the row (renders a `FilterGroup`).                              |
 | `placeholder`     | `string`                                                  | —       | Dropdown text while `sortBy` is unset.                                        |
@@ -48,7 +48,7 @@ import { SortControl } from "@/src/lib/shared/ui/SortControl";
 
 ## Rules and gotchas
 
-- It is fully controlled: the chevron and the dropdown show only what the parent passes back.
+- It is fully controlled: the order button and the dropdown show only what the parent passes back.
 - The order button is disabled while `sortBy` is unset — an order with no key means nothing,
   which is the `/games` behaviour this replaces.
 - The dropdown takes the row's remaining width (`flex: 1; min-width: 0`) and keeps its own

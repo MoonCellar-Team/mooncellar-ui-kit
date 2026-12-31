@@ -92,6 +92,10 @@ import { ButtonGroup } from "@/src/lib/shared/ui/Button/ButtonGroup";
 
 ## Compact size
 
+**Never pass `compact` on your own — add it only when the user explicitly asks for a compact button.**
+Default buttons (`40px`, `x2`/`x4` padding) are the standard control size across the app; adding
+`compact` unsolicited produces cramped, undersized buttons that clash with surrounding controls.
+
 `compact` drops the padding to `x05`/`x1`: a text button becomes a 20px-tall pill, a pill with
 13px type (`GHOST`) 26px, an icon 22px instead of 38px. It is a layout decision, not a style
 choice, and it is right in exactly one situation: **the button sits inside something that is

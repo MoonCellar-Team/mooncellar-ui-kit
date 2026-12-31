@@ -2,7 +2,7 @@ import classNames from "classnames";
 import { Button } from "../Button";
 import { Dropdown } from "../Dropdown";
 import { FilterGroup } from "../FilterGroup";
-import { SvgChevron } from "../svg";
+import { SvgSortAsc, SvgSortDesc } from "../svg";
 import styles from "./SortControl.module.scss";
 
 export type ISortOrder = "asc" | "desc";
@@ -64,11 +64,7 @@ export const SortControl = <T extends string>({
         disabled={isDisabled || !sortBy}
         onClick={() => onChange(sortBy, sortOrder === "asc" ? "desc" : "asc")}
       >
-        <SvgChevron
-          className={classNames(styles.sort__chevron, {
-            [styles.sort__chevron_asc]: sortOrder === "asc",
-          })}
-        />
+        {sortOrder === "asc" ? <SvgSortAsc /> : <SvgSortDesc />}
       </Button>
     </div>
   );

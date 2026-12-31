@@ -7,16 +7,4 @@
     flex: 1;
     min-width: 0;
   }
-
-  &__chevron {
-    transition: transform var(--duration-fast) var(--easing-out);
-
-    &_asc {
-      transform: rotate(180deg);
-    }
-
-    @include reducedMotion {
-      transition-duration: var(--duration-instant);
-    }
-  }
 }

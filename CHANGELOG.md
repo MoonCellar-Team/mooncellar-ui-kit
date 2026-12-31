@@ -3,6 +3,15 @@
 All notable changes to `MoonCellar-Team/mooncellar-ui-kit` are documented in this file.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.4.0] - 2026-12-31
+
+### Added
+- `web-ui`: `SvgSortAsc` and `SvgSortDesc` sort-direction icons.
+
+### Changed
+- `web-ui`: `SortControl` order toggle button now uses `SvgSortAsc` / `SvgSortDesc` instead of `SvgChevron` so it is visually distinct from the adjacent `Dropdown` chevron.
+- `web-ui`: Documented in `Button/CLAUDE.md` that `compact` is opt-in only on explicit user request.
+
 ## [0.3.2] - 2026-12-31
 
 ### Changed
