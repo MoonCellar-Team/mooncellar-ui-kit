@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { Icon } from "./Icon";
 import { Scrollbar } from "./Scrollbar";
 
 export interface SelectOption {
@@ -61,7 +62,7 @@ export function Select({
     if (!open && triggerRef.current) {
       const rect = triggerRef.current.getBoundingClientRect();
       const footerReserve = 56;
-      const searchOverhead = shouldShowSearch ? 64 : 8;
+      const searchOverhead = shouldShowSearch ? 58 : 12;
       const spaceBelow = window.innerHeight - footerReserve - rect.bottom;
       const spaceAbove = rect.top - 16;
       const shouldOpenUp = spaceBelow < Math.min(maxHeight, 240) + searchOverhead && spaceAbove > spaceBelow;
@@ -147,8 +148,17 @@ export function Select({
           }`}
           aria-hidden="true"
         >
-          <svg viewBox="0 0 512 512" width="16" height="16" fill="currentColor">
-            <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z" />
+          <svg
+            viewBox="0 0 24 24"
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            <path d="M6 9l6 6 6-6" />
           </svg>
         </span>
       </div>
@@ -179,21 +189,23 @@ export function Select({
           className={`mc-dropdown__inner${openUp ? " mc-dropdown__inner--up" : ""}`}
           role="listbox"
         >
-          {!openUp && <div className="mc-dropdown__placeholder" />}
           {shouldShowSearch && (
             <div className="mc-dropdown__search">
-              <input
-                ref={searchRef}
-                type="text"
-                value={query}
-                placeholder={searchPlaceholder}
-                onChange={(e) => setQuery(e.target.value)}
-              />
+              <div className="mc-dropdown__search-box">
+                <Icon name="search" size={14} className="mc-dropdown__search-icon" />
+                <input
+                  ref={searchRef}
+                  type="text"
+                  value={query}
+                  placeholder={searchPlaceholder}
+                  onChange={(e) => setQuery(e.target.value)}
+                />
+              </div>
             </div>
           )}
           <Scrollbar
             type="absolute"
-            scrollbarRight={8}
+            scrollbarRight={6}
             maxHeight={menuMaxHeight}
             className="mc-dropdown__scroll"
           >
@@ -203,7 +215,6 @@ export function Select({
               ) : (
                 filtered.map((opt) => {
                   const isSelected = opt.value === value;
-                  const showCheckSlot = isSelected || hasHints;
                   return (
                     <button
                       key={opt.value}
@@ -212,6 +223,8 @@ export function Select({
                       aria-selected={isSelected}
                       data-mc-focusable=""
                       className={`mc-dropdown__item${
+                        isSelected ? " mc-dropdown__item--selected" : ""
+                      }${
                         hasHints ? " mc-dropdown__item--with-hint" : ""
                       }`}
                       onClick={() => {
@@ -222,15 +235,27 @@ export function Select({
                     >
                       <span className="mc-dropdown__item-label">{opt.label}</span>
                       {opt.sub && <span className="mc-dropdown__hint">{opt.sub}</span>}
-                      {showCheckSlot && (
-                        <span
-                          className={`mc-dropdown__check${
-                            isSelected ? " mc-dropdown__check--checked" : ""
-                          }`}
-                          style={isSelected ? undefined : { visibility: "hidden" }}
-                          aria-hidden="true"
-                        />
-                      )}
+                      <span
+                        className={`mc-dropdown__check${
+                          isSelected ? " mc-dropdown__check--checked" : ""
+                        }`}
+                        aria-hidden="true"
+                      >
+                        {isSelected && (
+                          <svg
+                            viewBox="0 0 24 24"
+                            width="12"
+                            height="12"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="2.8"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                          >
+                            <path d="M5 13l4 4L19 7" />
+                          </svg>
+                        )}
+                      </span>
                     </button>
                   );
                 })

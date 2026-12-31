@@ -3,6 +3,11 @@
 All notable changes to `MoonCellar-Team/mooncellar-ui-kit` are documented in this file.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.3.2] - 2026-12-31
+
+### Changed
+- `tauri-ui`: Redesign `Select` (`mc-dropdown`) trigger, floating popover menu, search box, and option rows — align trigger chrome with `Input`/`Textarea`, replace the solid red reset pill and heavy chevron with refined stroke-based controls, add a search icon, and replace the bordered dot indicator with a crisp SVG checkmark badge and tinted selected row highlight.
+
 ## [0.3.1] - 2026-12-30
 
 ### Fixed
